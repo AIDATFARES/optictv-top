@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64">
+  <g>
+  <rect width="64" height="64" rx="12" fill="#1f232b"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#29c7e8" stroke-width="5"/>
+  <circle cx="32" cy="32" r="13" fill="#0e1014"/>
+  <path d="M29 25.5l10 6.5-10 6.5z" fill="#e3d6b8"/>
+  <circle cx="48" cy="16" r="3.2" fill="#e3d6b8"/></g>
+  <text x="76" y="43" font-family="Space Grotesk, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#f2f4f7">Optic</text>
+  <text x="166" y="43" font-family="Space Grotesk, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#29c7e8">TV</text>
+</svg>
